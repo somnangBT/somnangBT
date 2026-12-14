@@ -19,8 +19,15 @@ A Khmer-language online shop for Cambodia with online ordering and fast payment 
 - **Payments:** Bakong KHQR / ABA KHQR integration
 - **Tools:** Git, GitHub, Vercel, XAMPP
 
+## 💼 Experience
+
+- **Web Developer Intern — BELTEI International University** (3 months)
+- Final-year Software Engineering student at BELTEI International University
+
 ## 📂 Selected Work
 
+- **[AIS School Website](https://atijataputta.vercel.app/)** — public website for Atijataputta International School (Next.js, Khmer-first, mobile-first)
+- **AIS School Management System** — internal system for attendance, scores/GPA and report cards (Next.js + Prisma)
 - **[Portfolio](https://github.com/somnangBT/Portfolio_with_Nextjs)** — my personal portfolio (Next.js)
 - **[LuckShop Backend](https://github.com/somnangBT/Backend_Laravel_Shop)** — Laravel e-commerce API & admin
 - **Bakong & ABA KHQR Engine** — payment verification engine for Cambodian merchants
