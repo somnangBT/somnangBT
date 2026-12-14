@@ -35,6 +35,8 @@ A Khmer-language online shop for Cambodia with online ordering and fast payment 
 
 ## 📫 Contact
 
+- Portfolio: [yorn-somnang.vercel.app](https://yorn-somnang.vercel.app/)
+- Email: younsomnang4@gmail.com
 - Telegram: [@yorn_somnnag](https://t.me/yorn_somnnag)
 - GitHub: [@somnangBT](https://github.com/somnangBT)
 
